@@ -1,0 +1,43 @@
+:root{
+  --navy:#0b1e3c;
+  --dark-navy:#071226;
+  --grey:#f5f7fa;
+  --light:#ffffff;
+  --muted:#6b7280;
+  --primary:#0b5ed7;
+}
+body{font-family:"Poppins","Roboto",system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:#fff;color:#222}
+.bg-navy{background-color:var(--navy)!important}
+.text-navy{color:var(--navy)!important}
+.navbar-dark.bg-navy .navbar-brand,.navbar-dark.bg-navy .nav-link{color:#fff}
+.hero{background:linear-gradient(180deg,var(--navy),var(--dark-navy))}
+.card,.border,.navbar,.footer{border-color:#e5e7eb!important}
+a{color:#0d6efd}
+.stat .h2{letter-spacing:.5px}
+.btn-primary{background-color:var(--navy);border-color:var(--navy)}
+.btn-outline-primary{color:var(--navy);border-color:var(--navy)}
+.btn-outline-primary:hover{background-color:var(--navy);color:#fff}
+.bg-light{background-color:var(--grey)!important}
+img{max-width:100%;height:auto}
+@media (prefers-reduced-motion:no-preference){
+  .fade-in{animation:fadeIn .6s ease-in-out}
+}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+.hero-section{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy),#102a56)}
+.hero-section .headline{color:var(--light)}
+.hero-section .sub{color:#dbe3f4}
+.hero-illustration{filter:drop-shadow(0 8px 16px rgba(0,0,0,.25))}
+.badge-soft{background:rgba(255,255,255,.12);color:#e6eefc;border:1px solid rgba(255,255,255,.18);padding:.45rem .7rem;border-radius:999px;font-size:.78rem}
+.service-card{transition:transform .2s ease,box-shadow .2s ease}
+.service-card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.icon-circle{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#eef2ff;color:#3b82f6}
+.trust-tile{background:#fff;border:1px solid #e5e7eb;border-radius:.5rem;padding:1rem;display:flex;align-items:center;gap:.6rem}
+.trust-tile .bi{color:#198754}
+.testimonial{border:1px solid #e5e7eb;border-radius:.5rem;background:#fff}
+.gallery-thumb{border-radius:.5rem;overflow:hidden}
+.cta-strip{background:linear-gradient(90deg,#0b1e3c,#183a77);color:#fff}
+.footer{background:#0e1b36;color:#cfd8e3}
+
+.course-card .card-img-top{aspect-ratio:16/9;object-fit:cover;background:#0b1e3c}
+.course-card .badge{font-size:.75rem}

@@ -1,0 +1,10 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="College session">
+  <rect width="640" height="360" fill="#071226"/>
+  <g fill="#cfe3ff">
+    <rect x="80" y="120" width="480" height="140" rx="8"/>
+    <rect x="120" y="150" width="160" height="16" rx="8"/>
+    <rect x="120" y="178" width="120" height="16" rx="8"/>
+    <rect x="120" y="206" width="200" height="16" rx="8"/>
+  </g>
+  <text x="100" y="300" fill="#e6eefc" font-family="Poppins,Arial" font-size="20">College Session</text>
+</svg>

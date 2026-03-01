@@ -1,0 +1,10 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lab setup">
+  <rect width="640" height="360" fill="#071226"/>
+  <g stroke="#3a5ea7" fill="none" stroke-width="3">
+    <rect x="140" y="110" width="360" height="160" rx="12"/>
+    <circle cx="240" cy="190" r="26"/>
+    <circle cx="400" cy="190" r="26"/>
+    <path d="M266 190 h108"/>
+  </g>
+  <text x="240" y="320" fill="#e6eefc" font-family="Poppins,Arial" font-size="20">Lab Setup</text>
+</svg>

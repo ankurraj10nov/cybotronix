@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Cybotronix mark">
+  <rect width="96" height="96" fill="none"/>
+  <g fill="#0b1e3c">
+    <circle cx="48" cy="48" r="18"/>
+  </g>
+  <g fill="#22c55e">
+    <rect x="46" y="22" width="4" height="8" rx="2"/>
+    <rect x="46" y="66" width="4" height="8" rx="2"/>
+    <rect x="22" y="46" width="8" height="4" rx="2"/>
+    <rect x="66" y="46" width="8" height="4" rx="2"/>
+    <rect x="64" y="30" width="8" height="4" rx="2" transform="rotate(45 68 32)"/>
+    <rect x="24" y="62" width="8" height="4" rx="2" transform="rotate(45 28 64)"/>
+  </g>
+</svg>

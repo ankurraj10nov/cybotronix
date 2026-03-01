@@ -1,0 +1,9 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Workshop">
+  <rect width="640" height="360" fill="#0b1e3c"/>
+  <g stroke="#3a5ea7" fill="none">
+    <rect x="80" y="80" width="200" height="140" rx="12"/>
+    <circle cx="420" cy="180" r="70"/>
+    <path d="M380 180 h80 M420 140 v80"/>
+  </g>
+  <text x="100" y="250" fill="#e6eefc" font-family="Poppins,Arial" font-size="20">Robotics Workshop</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Course IoT">
+  <rect width="640" height="360" fill="#0b1e3c"/>
+  <g stroke="#4b7bd8" fill="none" stroke-width="3">
+    <circle cx="320" cy="180" r="80"/>
+    <circle cx="320" cy="180" r="48"/>
+    <path d="M320 100 v20 M320 260 v20 M260 180 h-20 M420 180 h20"/>
+  </g>
+  <text x="260" y="320" fill="#e6eefc" font-family="Poppins,Arial" font-size="18">IoT Essentials</text>
+</svg>

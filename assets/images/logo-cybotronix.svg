@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="42" viewBox="0 0 360 42" role="img" aria-label="Cybotronix logo">
+  <rect width="360" height="42" fill="none"/>
+  <!-- Minimal mark -->
+  <g transform="translate(0,2)">
+    <circle cx="18" cy="19" r="9" fill="#0b1e3c"/>
+    <rect x="16" y="0" width="4" height="8" rx="2" fill="#22c55e"/>
+    <rect x="16" y="30" width="4" height="8" rx="2" fill="#22c55e"/>
+    <rect x="0" y="17" width="8" height="4" rx="2" fill="#22c55e"/>
+    <rect x="28" y="17" width="8" height="4" rx="2" fill="#22c55e"/>
+  </g>
+  <!-- Wordmark -->
+  <g fill="#0b1e3c" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="1">
+    <text x="48" y="28">CYBOTRONIX</text>
+  </g>
+</svg>

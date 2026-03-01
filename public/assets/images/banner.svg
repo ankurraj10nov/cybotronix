@@ -1,0 +1,21 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Robotics training banner placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b1e3c"/>
+      <stop offset="100%" stop-color="#071226"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#g)"/>
+  <g fill="none" stroke="#2b4b86" opacity=".6">
+    <circle cx="320" cy="320" r="180"/>
+    <circle cx="320" cy="320" r="120"/>
+    <circle cx="320" cy="320" r="60"/>
+    <path d="M800 160 h240 l40 40 v240 l-40 40 h-240 l-40 -40 v-240 z" />
+  </g>
+  <text x="80" y="340" font-family="Poppins,Arial,sans-serif" font-size="42" fill="#fff" font-weight="600">
+    Robotics • Embedded • IoT
+  </text>
+  <text x="80" y="388" font-family="Poppins,Arial,sans-serif" font-size="20" fill="#cbd5e1">
+    Hands-on training for colleges and universities
+  </text>
+</svg>
